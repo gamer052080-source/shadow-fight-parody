@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бой с Тенью 2 — пародия</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="game-header">
+      <p class="eyebrow">независимая браузерная пародия</p>
+      <h1>Бой с Тенью <span>2</span></h1>
+      <p class="subtitle">Тень всё поняла. К сожалению.</p>
+    </header>
+
+    <section class="game-card" aria-label="Игровое поле">
+      <canvas id="game" width="960" height="540">
+        Ваш браузер не поддерживает canvas.
+      </canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-panel">
+          <p id="overlay-kicker" class="eyebrow">60 секунд славы</p>
+          <h2 id="overlay-title">Готов к бою?</h2>
+          <p id="overlay-text">A/D — движение, W — прыжок, J — удар, K — мощный удар.</p>
+          <button id="start-button" type="button">Начать бой</button>
+          <p class="hint">R — перезапуск, P — пауза</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Сенсорное управление">
+      <div class="control-group">
+        <button type="button" data-action="left" aria-label="Влево">←</button>
+        <button type="button" data-action="right" aria-label="Вправо">→</button>
+        <button type="button" data-action="jump" aria-label="Прыжок">W</button>
+      </div>
+      <div class="control-group control-group-right">
+        <button type="button" data-action="punch" aria-label="Быстрый удар">J</button>
+        <button type="button" class="heavy" data-action="heavy" aria-label="Мощный удар">K</button>
+      </div>
+    </section>
+
+    <p class="footer-note">Графика нарисована кодом. Тень тоже.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
